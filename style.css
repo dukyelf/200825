@@ -4,6 +4,7 @@
 *{
     border: 0px solid rgb(255, 0, 0);
     margin: 0%;
+    font-family: 'Inria Sans';
 }
 
 body{
@@ -14,64 +15,86 @@ header{
     display: flex;
     flex-direction: row;
     font-size: large;
-background: goldenrod;
-padding: 0.4%;
+background: #EBAD00;
+padding: 1%;
+align-items: center;
 }
 
 .header-img{
     width:50%;
-    margin-left: 1%;
+    margin-left: 5%;
     color: white;
-    font-family: 'Inria Sans';
     font-size: 20pt;
 }
 
 .header-links{
-    font-family: 'Inria Sans';
     width: 50%;
     display: flex;
-    font-size: 20pt;
+    font-size: 15pt;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-between;
+    margin-right: 5%;
+}
 
+.headerlinkssecao{
+    display: flex;
+    flex-direction: row;
+    align-content: center;
+    justify-content: space-evenly;
+    width: 100%;
 }
 
 .pesquisa{
     display: flex;
     flex-direction: row;
     font-size: large;
-    padding: 0.2%;
-    background: gold;
-    align-items: center;
-    border-radius: 15px;
+    padding: 1%;
+    width: 75%;
     justify-content: space-between;
 }
 
+.pesquisasecao{
+    display: flex;
+    flex-direction: row;
+}
 .pesquisaprevia{
-    font-family: 'Inria Sans';
-    font-size: 20pt;
-    color: white;
-    margin-left: 4%;
+    font-size: 15pt;
+    padding: 5%;
+    width: 70%;
 }
 
 .botaopesq{
-    width: 20%;
-    background: #19afb4;
-    border-radius: 15px;
-    img{height:20px}
+    background: #02C0CC;
+    border-radius: 10px;
+    padding: 6%;
+    img{height:20px};
+    transition:all 0.2s ease-in-out
+}   
+
+.botaopesq:hover{
+    background:#00d6e5;;
 }
+
+input::placeholder {
+        color: #ffffff;
+        opacity: 1;
+}
+input[type=text]{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    background:#FEC400;
+    border-radius: 10px;
+    outline: none;
+
+}
+
 a{
     display: flex;
     align-items: center;
     color: rgb(255, 255, 255);
     text-decoration: none;
-    font-weight: 500;
-    
 }
 
-hr{
-    background-color: #2a2a2a;
-}
 
 .principal{
     display: flex;
@@ -81,28 +104,27 @@ hr{
 .section-um{
     display:flex;
     flex-direction: row;
-    background: gold;
+    background:#FEC400;
     justify-content: center;
+    padding:2%
 }
 
 .section-um-conteudo{
     width: 60%;
     display: flex;
     flex-direction: column;
-    height: 55vh;
     margin-top: 3%;
     margin-right: 5%;
+    margin-left: 5%;
 }
 
 .section-um-conteudo-titulo{
-    font-family: 'Inria Sans';
     color: #FFFFFF;
     font-weight: bold;
     font-size: 53px;
 }
 
 .suct-descricao{
-    font-family: 'Inria Sans';
     color: #FFFFFF;
     font-weight: regular;
     font-size: 20px;
@@ -112,67 +134,73 @@ hr{
 .foto{
     display: flex;
     margin-top: 3%;
+    margin-right: 5%;
 }
 
 .botoes{
     display: flex;
     flex-direction: row;
-    margin-top:7%;
-    margin-right: 24%;
+    margin-top:3%;
+    margin-right: 40%;
+    width:90%;
     justify-content: space-between;
 }
 
 .botao{
     display: flex;
-    background: #19afb4;
-    font-family: 'Inria Sans';
+    background: #02C0CC;
     color: #FFFFFF;
-    width: 340px;
+    width: 250px;
     justify-content: center;
     font-weight: bold;
     padding: 2%;
     font-size: 30px;
     border-radius: 10px;
+    transition: all 0.2s ease-in-out
 }
 
+.botao:hover{
+    background:#00d6e5;;
+}
 .botao2{
     display: flex;
     border: 3px solid white;
-    font-family: 'Inria Sans';
     color: #FFFFFF;
-    width: 340px;
+    width: 250px;
     justify-content: center;
     font-weight: bold;
     padding: 2%;
     font-size: 30px;
     border-radius: 10px;
+    transition: all 0.2s ease-in-out;
+}
+
+.botao2:hover{
+    background:#ffffff82;;
 }
 
 .section-2{
     display:flex;
     flex-direction: row;
-    margin-left: 6%;
-    
+    padding:2%
 }
 
 .section-2-conteudo{
 width: 60%;
     display: flex;
     flex-direction: column;
-    height: 55vh;
     margin-top: 3%;
     margin-right: 5%;
+    margin-left: 5%;
 }
 
 .sect2título{
-    font-family: 'Inria Sans';
     color: #000000;
     font-weight: bold;
     font-size: 53px;
 }
 
 .sect2desc{
-    font-family: 'Inria Sans';
     color: #000000;
     font-weight: regular;
     font-size: 20px;
@@ -187,49 +215,51 @@ width: 60%;
 }
 .botao3{
     display: flex;
-    background: gold;
-    font-family: 'Inria Sans';
+    background: #FEC400;
     color: #FFFFFF;
-    width: 340px;
+    width: 250px;
     justify-content: center;
     font-weight: bold;
-    padding: 1%;
+    padding: 2%;
     font-size: 30px;
     border-radius: 10px;
+    transition: all 0.2s ease-in-out;
 }
 
+.botao3:hover{
+    background: #fffb18;
+}
 .foto2{
     display: flex;
     margin-top: 3%;
+    margin-right: 5%;
 }
 
 .section-tres{
     display:flex;
     flex-direction: row;
-    background: gold;
+    background: #FEC400;
     justify-content: center;
     text-align: center;
+    padding:2%
 }
 
 .section-tres-conteudo{
     width: 60%;
     display: flex;
     flex-direction: column;
-    height: 100vh;
     margin-top: 3%;
     margin-right: 5%;
     align-items: center;
 }
 
 .section-tres-conteudo-titulo{
-    font-family: 'Inria Sans';
     color: #ffffff;
     font-weight: bold;
     font-size: 53px;
 }
 
 .suct3-descricao{
-    font-family: 'Inria Sans';
     color: #ffffff;
     font-weight: regular;
     font-size: 20px;
@@ -239,8 +269,11 @@ width: 60%;
 .fotos3{
     display: flex;
     flex-direction: row;
+    width: 150%;
+    justify-content: space-between;
 }
 .foto3{
     display: flex;
     margin-top: 3%;
+    border:2px solid white
 }
